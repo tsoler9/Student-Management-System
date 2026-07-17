@@ -1,0 +1,52 @@
+// =========================================================
+// Design tokens — Student Information System
+// Palette: deep teal + slate blue, mixed as a diagonal gradient.
+// One deliberate exception: $danger stays red — destructive
+// actions (delete) and true error states rely on that
+// convention for safety, everything else stays in-family.
+// =========================================================
+
+// Brand tokens
+$brand-teal:       #14806B;
+$brand-teal-dark:  #0E5F50;
+$brand-blue:       #1D5C8E;
+$brand-blue-dark:  #163F63;
+$brand-cyan:       #17A398;
+$brand-navy:       #16283A;
+$brand-tint:       #F2F8F7;
+
+// Bootstrap theme colors
+$primary:    $brand-blue;
+$secondary:  $brand-teal;
+$success:    #2E9E6B;
+$info:       #2F86C2;
+$warning:    $brand-cyan;
+$danger:     #D64550;
+$dark:       $brand-navy;
+$light:      $brand-tint;
+
+// Body
+$body-bg:    $brand-tint;
+$body-color: #1E2A32;
+
+// Links
+$link-color:       $brand-blue;
+$link-hover-color: $brand-teal-dark;
+
+// Shape & elevation
+$border-radius:    .6rem;
+$border-radius-sm: .45rem;
+$border-radius-lg: .85rem;
+$box-shadow-sm: 0 1px 3px rgba(15, 45, 60, .08);
+$box-shadow:    0 4px 16px rgba(15, 45, 60, .08);
+$box-shadow-lg: 0 12px 32px rgba(15, 45, 60, .14);
+
+// Typography
+$font-family-sans-serif: 'Nunito', sans-serif;
+$headings-font-family:   'Sora', sans-serif;
+$headings-font-weight:   700;
+$font-size-base:  0.9rem;
+$line-height-base: 1.6;
+
+// Tables
+$table-hover-bg: rgba($brand-teal, .06);
